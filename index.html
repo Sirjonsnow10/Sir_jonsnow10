@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anand Kumar | Personal Site</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+      }body {
+      background: linear-gradient(to bottom right, #f8f4f4,                 #eae6ff);
+      color: #333;
+      padding: 20px;
+      }
+
+.nav {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: #ffffffcc;
+  padding: 15px;
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  z-index: 1000;
+  transition: transform 0.3s ease;
+}
+
+.nav:hover {
+  transform: scale(1.1);
+}
+
+.menu {
+  position: absolute;
+  top: 70px;
+  left: 0;
+  background-color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: none;
+  flex-direction: column;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.menu a {
+  color: #444;
+  margin: 5px 0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav:hover .menu {
+  display: flex;
+}
+
+header {
+  text-align: center;
+  padding: 100px 20px 30px;
+}
+
+header h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2em;
+  color: #666;
+}
+
+.photo {
+  width: 200px;
+  height: 200px;
+  margin: 30px auto;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fce4ec 30%, #f8bbd0 100%);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.photo::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 60%;
+  height: 60%;
+  background: radial-gradient(circle at 30% 30%, #333, #000);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: blink 5s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffffcc;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  margin-bottom: 15px;
+  color: #444;
+}
+
+ul li {
+  margin: 10px 0;
+}
+
+footer {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 0.9em;
+  color: #888;
+}
+
+  </style>
+</head>
+<body>  <div class="nav">
+    <div class="icon">🏠</div>
+    <div class="menu">
+      <a href="#about">About</a>
+      <a href="#likes">Likes</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>  <header>
+    <h1>Hi, I'm Anand Kumar</h1>
+    <p>Exploring pixels, code & deep thoughts — one click at a time.</p>
+  </header>  <div class="photo"></div>  <section id="about">
+    <h2>About Me</h2>
+    <p>Main ek sochne wala insaan hoon — jise design pasand hai, code se pyar hai aur khamoshi mein bhi kahani mil jaati hai. Har din kuch naya seekhne ka junoon, aur har baat ko deeply samajhne ka jazba hai. Jo bhi main karta hoon, usme main khud ko kho deta hoon — phir chahe vo ek line ka code ho, ya ek lambi kahani.</p>
+  </section>  <section id="likes">
+    <h2>My Likes & Dislikes</h2>
+    <ul>
+      <li>💙 Soft aesthetic colors</li>
+      <li>📖 Stories with emotions</li>
+      <li>🎨 Creative design & animations</li>
+      <li>🧠 Deep conversations</li>
+      <li>🚫 Shallow talk & meaningless noise</li>
+    </ul>
+  </section>  <section>
+    <h2>Creative Vibes</h2>
+    <p>"Tum kuch bhi puchh lo, main soch ke jawab deta hoon — chahe HTML ho ya zindagi. Mera style thoda poetic, thoda curious aur thoda experimental hai. Yeh website mere dimaag ki ek digital copy hai — calm, creative, aur alive."</p>
+  </section>  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:anand@email.com">anand@email.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/sir_jonsnow10" target="_blank">@sir_jonsnow10</a></p>
+  </section>  <footer>
+    &copy; 2025 Anand Kumar. Crafted with curiosity.
+  </footer></body>
+</html>
